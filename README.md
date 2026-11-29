@@ -8,7 +8,7 @@
   <a href="https://github.com/3Danger/hatch-releases/releases/latest/download/Hatch.dmg"><b>Download for macOS</b></a> · macOS 26+ · free
 </p>
 
-<p align="center"><img src="docs/media/demo.gif" width="800" alt="Hatch: a command in the panel, a grep filter, the clipboard, screenshots with ⇧⌘4, the folder tree, apps and the calculator"></p>
+<p align="center"><img src="docs/media/demo.gif" width="800" alt="Hatch: ⌥Space over any app — live htop, a grep filter on saved output, a screenshot found by its text, readable JSON, apps and the calculator"></p>
 <p align="center"><a href="docs/media/demo.mp4">Full-quality video</a></p>
 
 ## Why
